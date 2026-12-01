@@ -1,0 +1,522 @@
+[
+ {
+  "file": "g1_01.png",
+  "group": "g1",
+  "variant": 1,
+  "prompt": "Residential street in Hanoi, Vietnam, daytime. A large white and green city bus is parked at the right curb about 10 meters ahead. A Vietnamese schoolchild in a white shirt and dark blue shorts with a backpack is stepping out from behind the front of the parked bus into the road. Tube houses, motorbikes parked on the sidewalk, overhead electric wires. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3101,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_02.png",
+  "group": "g1",
+  "variant": 2,
+  "prompt": "Narrow neighborhood street in Ho Chi Minh City, Vietnam, afternoon. A yellow city bus is stopped at a bus stop on the right side of the road. A small Vietnamese child is running out into the road from behind the back of the bus, partly hidden by the bus. Shop houses, a few motorbikes, trees. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3102,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_03.png",
+  "group": "g1",
+  "variant": 1,
+  "prompt": "Residential street in Hanoi, Vietnam, daytime. A large white and green city bus is parked at the right curb about 10 meters ahead. A Vietnamese schoolchild in a white shirt and dark blue shorts with a backpack is stepping out from behind the front of the parked bus into the road. Tube houses, motorbikes parked on the sidewalk, overhead electric wires. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3103,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_04.png",
+  "group": "g1",
+  "variant": 2,
+  "prompt": "Narrow neighborhood street in Ho Chi Minh City, Vietnam, afternoon. A yellow city bus is stopped at a bus stop on the right side of the road. A small Vietnamese child is running out into the road from behind the back of the bus, partly hidden by the bus. Shop houses, a few motorbikes, trees. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3104,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_05.png",
+  "group": "g1",
+  "variant": 1,
+  "prompt": "Residential street in Hanoi, Vietnam, daytime. A large white and green city bus is parked at the right curb about 10 meters ahead. A Vietnamese schoolchild in a white shirt and dark blue shorts with a backpack is stepping out from behind the front of the parked bus into the road. Tube houses, motorbikes parked on the sidewalk, overhead electric wires. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3105,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_06.png",
+  "group": "g1",
+  "variant": 2,
+  "prompt": "Narrow neighborhood street in Ho Chi Minh City, Vietnam, afternoon. A yellow city bus is stopped at a bus stop on the right side of the road. A small Vietnamese child is running out into the road from behind the back of the bus, partly hidden by the bus. Shop houses, a few motorbikes, trees. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3106,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_07.png",
+  "group": "g1",
+  "variant": 1,
+  "prompt": "Residential street in Hanoi, Vietnam, daytime. A large white and green city bus is parked at the right curb about 10 meters ahead. A Vietnamese schoolchild in a white shirt and dark blue shorts with a backpack is stepping out from behind the front of the parked bus into the road. Tube houses, motorbikes parked on the sidewalk, overhead electric wires. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3107,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g1_08.png",
+  "group": "g1",
+  "variant": 2,
+  "prompt": "Narrow neighborhood street in Ho Chi Minh City, Vietnam, afternoon. A yellow city bus is stopped at a bus stop on the right side of the road. A small Vietnamese child is running out into the road from behind the back of the bus, partly hidden by the bus. Shop houses, a few motorbikes, trees. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3108,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_01.png",
+  "group": "g2",
+  "variant": 1,
+  "prompt": "Hanoi street at night in heavy rain. A pedestrian in a colorful plastic raincoat is crossing the road on a zebra crossing in front of the car, lit by the headlights. Wet asphalt with long reflections of street lights and shop signs, visible rain streaks, motorbike riders in raincoats. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3201,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_02.png",
+  "group": "g2",
+  "variant": 2,
+  "prompt": "Wide city road in Vietnam at night, pouring rain. Two people holding umbrellas are crossing the road between cars, a city bus with lights on in the next lane. Puddles, water droplets and rain streaks, glare from oncoming headlights, dark low-light grainy photo. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3202,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_03.png",
+  "group": "g2",
+  "variant": 1,
+  "prompt": "Hanoi street at night in heavy rain. A pedestrian in a colorful plastic raincoat is crossing the road on a zebra crossing in front of the car, lit by the headlights. Wet asphalt with long reflections of street lights and shop signs, visible rain streaks, motorbike riders in raincoats. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3203,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_04.png",
+  "group": "g2",
+  "variant": 2,
+  "prompt": "Wide city road in Vietnam at night, pouring rain. Two people holding umbrellas are crossing the road between cars, a city bus with lights on in the next lane. Puddles, water droplets and rain streaks, glare from oncoming headlights, dark low-light grainy photo. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3204,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_05.png",
+  "group": "g2",
+  "variant": 1,
+  "prompt": "Hanoi street at night in heavy rain. A pedestrian in a colorful plastic raincoat is crossing the road on a zebra crossing in front of the car, lit by the headlights. Wet asphalt with long reflections of street lights and shop signs, visible rain streaks, motorbike riders in raincoats. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3205,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_06.png",
+  "group": "g2",
+  "variant": 2,
+  "prompt": "Wide city road in Vietnam at night, pouring rain. Two people holding umbrellas are crossing the road between cars, a city bus with lights on in the next lane. Puddles, water droplets and rain streaks, glare from oncoming headlights, dark low-light grainy photo. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3206,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_07.png",
+  "group": "g2",
+  "variant": 1,
+  "prompt": "Hanoi street at night in heavy rain. A pedestrian in a colorful plastic raincoat is crossing the road on a zebra crossing in front of the car, lit by the headlights. Wet asphalt with long reflections of street lights and shop signs, visible rain streaks, motorbike riders in raincoats. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3207,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g2_08.png",
+  "group": "g2",
+  "variant": 2,
+  "prompt": "Wide city road in Vietnam at night, pouring rain. Two people holding umbrellas are crossing the road between cars, a city bus with lights on in the next lane. Puddles, water droplets and rain streaks, glare from oncoming headlights, dark low-light grainy photo. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3208,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_01.png",
+  "group": "g3",
+  "variant": 1,
+  "prompt": "Narrow alley in the Hanoi old quarter, daytime. Small cars parked along both sides, several people walking in the alley, a street vendor with a carrying pole, motorbikes, tube houses with balconies and potted plants, tangled electric wires overhead. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3301,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_02.png",
+  "group": "g3",
+  "variant": 2,
+  "prompt": "Small residential alley in Saigon, bright daytime. A parked white car and a parked taxi on the left, a mother walking with a child and an old man on the right, motorbikes parked in front of houses, laundry on balconies. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3302,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_03.png",
+  "group": "g3",
+  "variant": 1,
+  "prompt": "Narrow alley in the Hanoi old quarter, daytime. Small cars parked along both sides, several people walking in the alley, a street vendor with a carrying pole, motorbikes, tube houses with balconies and potted plants, tangled electric wires overhead. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3303,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_04.png",
+  "group": "g3",
+  "variant": 2,
+  "prompt": "Small residential alley in Saigon, bright daytime. A parked white car and a parked taxi on the left, a mother walking with a child and an old man on the right, motorbikes parked in front of houses, laundry on balconies. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3304,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_05.png",
+  "group": "g3",
+  "variant": 1,
+  "prompt": "Narrow alley in the Hanoi old quarter, daytime. Small cars parked along both sides, several people walking in the alley, a street vendor with a carrying pole, motorbikes, tube houses with balconies and potted plants, tangled electric wires overhead. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3305,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_06.png",
+  "group": "g3",
+  "variant": 2,
+  "prompt": "Small residential alley in Saigon, bright daytime. A parked white car and a parked taxi on the left, a mother walking with a child and an old man on the right, motorbikes parked in front of houses, laundry on balconies. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3306,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_07.png",
+  "group": "g3",
+  "variant": 1,
+  "prompt": "Narrow alley in the Hanoi old quarter, daytime. Small cars parked along both sides, several people walking in the alley, a street vendor with a carrying pole, motorbikes, tube houses with balconies and potted plants, tangled electric wires overhead. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3307,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g3_08.png",
+  "group": "g3",
+  "variant": 2,
+  "prompt": "Small residential alley in Saigon, bright daytime. A parked white car and a parked taxi on the left, a mother walking with a child and an old man on the right, motorbikes parked in front of houses, laundry on balconies. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3308,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_01.png",
+  "group": "g4",
+  "variant": 1,
+  "prompt": "Suburban road in northern Vietnam in dense morning fog, very low visibility. A city bus and two cars ahead with taillights glowing through the fog, a person standing on the roadside shoulder, rice fields and trees fading into grey haze. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3401,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_02.png",
+  "group": "g4",
+  "variant": 2,
+  "prompt": "Vietnamese city road at sunset with strong backlight, the low sun directly ahead causing lens glare. A bus and several cars ahead appear as dark silhouettes, a pedestrian standing at the roadside, motorbikes, long shadows toward the camera. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3402,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_03.png",
+  "group": "g4",
+  "variant": 1,
+  "prompt": "Suburban road in northern Vietnam in dense morning fog, very low visibility. A city bus and two cars ahead with taillights glowing through the fog, a person standing on the roadside shoulder, rice fields and trees fading into grey haze. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3403,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_04.png",
+  "group": "g4",
+  "variant": 2,
+  "prompt": "Vietnamese city road at sunset with strong backlight, the low sun directly ahead causing lens glare. A bus and several cars ahead appear as dark silhouettes, a pedestrian standing at the roadside, motorbikes, long shadows toward the camera. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3404,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_05.png",
+  "group": "g4",
+  "variant": 1,
+  "prompt": "Suburban road in northern Vietnam in dense morning fog, very low visibility. A city bus and two cars ahead with taillights glowing through the fog, a person standing on the roadside shoulder, rice fields and trees fading into grey haze. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3405,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_06.png",
+  "group": "g4",
+  "variant": 2,
+  "prompt": "Vietnamese city road at sunset with strong backlight, the low sun directly ahead causing lens glare. A bus and several cars ahead appear as dark silhouettes, a pedestrian standing at the roadside, motorbikes, long shadows toward the camera. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3406,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_07.png",
+  "group": "g4",
+  "variant": 1,
+  "prompt": "Suburban road in northern Vietnam in dense morning fog, very low visibility. A city bus and two cars ahead with taillights glowing through the fog, a person standing on the roadside shoulder, rice fields and trees fading into grey haze. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3407,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g4_08.png",
+  "group": "g4",
+  "variant": 2,
+  "prompt": "Vietnamese city road at sunset with strong backlight, the low sun directly ahead causing lens glare. A bus and several cars ahead appear as dark silhouettes, a pedestrian standing at the roadside, motorbikes, long shadows toward the camera. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3408,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_01.png",
+  "group": "g5",
+  "variant": 1,
+  "prompt": "Evening rush hour on a crowded street in Ho Chi Minh City. Dense traffic of motorbikes, a city bus in the next lane, several cars ahead, pedestrians waiting and crossing at the corner, shop signs and street lights turning on. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3501,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_02.png",
+  "group": "g5",
+  "variant": 2,
+  "prompt": "Busy intersection in Hanoi at rush hour, late afternoon. A city bus turning ahead, taxis and cars, hundreds of motorbikes, people crossing the road on a zebra crossing, traffic lights, trees and shop houses. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3502,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_03.png",
+  "group": "g5",
+  "variant": 1,
+  "prompt": "Evening rush hour on a crowded street in Ho Chi Minh City. Dense traffic of motorbikes, a city bus in the next lane, several cars ahead, pedestrians waiting and crossing at the corner, shop signs and street lights turning on. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3503,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_04.png",
+  "group": "g5",
+  "variant": 2,
+  "prompt": "Busy intersection in Hanoi at rush hour, late afternoon. A city bus turning ahead, taxis and cars, hundreds of motorbikes, people crossing the road on a zebra crossing, traffic lights, trees and shop houses. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3504,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_05.png",
+  "group": "g5",
+  "variant": 1,
+  "prompt": "Evening rush hour on a crowded street in Ho Chi Minh City. Dense traffic of motorbikes, a city bus in the next lane, several cars ahead, pedestrians waiting and crossing at the corner, shop signs and street lights turning on. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3505,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_06.png",
+  "group": "g5",
+  "variant": 2,
+  "prompt": "Busy intersection in Hanoi at rush hour, late afternoon. A city bus turning ahead, taxis and cars, hundreds of motorbikes, people crossing the road on a zebra crossing, traffic lights, trees and shop houses. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3506,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_07.png",
+  "group": "g5",
+  "variant": 1,
+  "prompt": "Evening rush hour on a crowded street in Ho Chi Minh City. Dense traffic of motorbikes, a city bus in the next lane, several cars ahead, pedestrians waiting and crossing at the corner, shop signs and street lights turning on. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3507,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ },
+ {
+  "file": "g5_08.png",
+  "group": "g5",
+  "variant": 2,
+  "prompt": "Busy intersection in Hanoi at rush hour, late afternoon. A city bus turning ahead, taxis and cars, hundreds of motorbikes, people crossing the road on a zebra crossing, traffic lights, trees and shop houses. Dashcam photo at driver eye level looking down the lane, no dashboard visible, realistic photo, natural colors, correct anatomy",
+  "seed": 3508,
+  "size": [
+   960,
+   540
+  ],
+  "tool": "Pollinations.ai",
+  "model": "flux"
+ }
+]
